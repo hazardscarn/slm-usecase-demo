@@ -1,0 +1,19 @@
+{
+  "n": 500,
+  "parse_ok": 1.0,
+  "flow_accuracy": 0.828,
+  "intent_accuracy": 0.77,
+  "intent_in_predicted_flow": 0.964,
+  "flags_overall_accuracy": 0.9690666666666666,
+  "flags_overall_precision": 0.8251008064516129,
+  "flags_overall_recall": 0.9332953249714937,
+  "flags_overall_f1": 0.8758694489031568,
+  "flags_weighted_accuracy": 0.9459908779931586,
+  "flags_weighted_f1": 0.8845325965366887,
+  "flags_macro_f1": 0.8991367839228613,
+  "all_flags_exact_match": 0.416,
+  "seconds": 232.7,
+  "calls_per_s": 2.15,
+  "prompt_tokens_mean": 2067,
+  "completion_tokens_mean": 207
+}

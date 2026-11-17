@@ -218,3 +218,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- slm-usecase-demo ---
+data/abcd/*.gz
+data/processed/
+.venv/
+*.safetensors
+vllm/.env
+models/
+.venv-quant/
+results/**/ckpt/
+data/abcd/*.json

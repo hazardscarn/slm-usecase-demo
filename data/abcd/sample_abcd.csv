@@ -1,0 +1,595 @@
+convo_id,transcript,flow,intent,act_verify_identity,act_ask_the_oracle,act_validate_purchase,act_make_password,act_promo_code,act_subscription_status,act_offer_refund,act_make_purchase,act_record_reason,act_enter_details,act_shipping_status,act_update_order,act_pull_up_account,act_update_account,act_send_link,act_notify_team,act_membership,act_search_faq,act_try_again,act_log_out_in,act_instructions,act_search_jeans,act_search_shirt,act_search_boots,act_search_jacket,act_search_pricing,act_search_timing,act_search_membership,act_search_policy,act_select_faq
+6312,"Agent: Hello, how may I help you today?
+Customer: Hi! Can you help me check the benefits of my subscription?
+Agent: Sure, no problem. Please give me a moment to look up that information for you.
+Customer: I have bronze
+System: Searching the FAQ pages ...
+Customer: I am thinking of buying the shirt that is on sale right now
+System: System Action: search membership
+System: FAQ answer related to membership (question3) was selected.
+Agent: All members are invited to the annual holiday extravaganza with open bar and free flights from anywhere in the US.
+Customer: How about shipping fee?
+Agent: Additionally, Bronze members save on shipping fees and receive promo codes.
+Customer: so no shipping fees, right?
+Agent: Regular shipping is free. There may be an extra fee if you choose expedited shipping.
+Customer: oh ok. Thank you
+Customer: good info
+Agent: You are welcome.
+Agent: Is there anything else I can help you with today?
+Customer: That's all
+Customer: Thank you
+Agent: Thank you. Have a great day!",manage_account,status_shipping_question,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,True,False,False,False,False,False,False,False,False,False,True,False,True
+6411,"Agent: hello
+Customer: Hello, I am trying to access my account and I lost my phone so I cannot get the two factor authentcation code
+Agent: Let's resolve it
+Customer: Thanks
+Agent: Give me your full name
+Customer: Sanya Afzal
+System: Account has been pulled up for Sanya Afzal.
+Agent: Give me your email address so I can send the reset code to it
+Customer: sanyaafzal374@email.com
+System: Details of sanyaafzal374@email.com have been entered.
+Agent: I have sent a mail containing the reset code to your email
+Customer: Great thanks!
+Agent: To be safe please follow security best practices
+Agent: I will send you a link now on security best practices
+System: A link will be sent.
+Agent: All done
+Customer: Ok cool
+Agent: Would this be all for today?
+Customer: Yes that is all I needed",account_access,reset_2fa,False,False,False,False,False,False,False,False,False,True,False,False,True,False,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+5829,"Agent: How can I help you?
+Customer: Hi, yes can you tell more about this Michael Kors Shirt that I am interested in? What is the fabric content?
+System: Searching the FAQ pages ...
+System: System Action: search shirt
+Agent: We make it out of 100 natural fibers like cotton, linen, wool or a blend.
+Agent: Pure cotton is our most popular, to check the label on the collar should tell you before you buy.
+System: FAQ answer related to shirt (other4) was selected.
+Customer: What are the washing instructions for it?
+Agent: You can throw it in the washer like normal. Although we'd like you to use color-guard.
+System: FAQ answer related to shirt (how2) was selected.
+Customer: Thank you. That's all I needed to know.
+Agent: Then have a great day!",single_item_query,shirt_how_2,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,True,False,False,False,False,True,False,False,False,False,False,False,True
+1152,"Agent: Hello. Can I help you with anything today?
+Customer: Yes, I would like to check the status of my order. The delivery time is incorrect and I have to change it.
+Agent: I see. Can I have your name please?
+Customer: Yes, David Williams
+Agent: Thank you David. Do you also have your account ID and order number?
+System: Account has been pulled up for David Williams.
+Customer: The account ID is XDL32TB9OS and the order id is 9679602249
+System: Identity verification in progess ...
+Agent: Thank you David. What time is it currently schedule for and when would you like to change it to?
+System: Querying the system for an answer ...
+Customer: It is scheduled for 10 am. 6 pm would be better. It says it has been shipped but I am assuming that doesn't mean it was delivered?
+Agent: Let me look into this for you.
+Customer: Thank you
+Agent: Ok let me change this delivery time for you.
+Agent: Hold just one moment.
+System: Account has been updated with David Williams.
+System: Order has been updated with change time.
+Agent: Ok David I have changed the delivery time for the evening.
+Agent: Is there anything else I can help you with?
+Customer: Thank is all. Thank you
+Customer: That is all I mean
+Agent: You are welcome.",order_issue,status_delivery_time,True,True,False,False,False,False,False,False,False,False,False,True,True,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+4969,"Agent: Hello! Thank you for contacting us today. How can I help you?
+Customer: Hello, I have a quetion about the status of my subscription. I would like to find out how much is due
+Agent: Sure! Can I get your name please?
+Customer: Joyce Wu
+System: Account has been pulled up for Joyce Wu.
+Agent: Thank you, Joyce. Can I also get the Account ID and Order ID?
+Customer: HQ2QMNS1LU, 1078685111
+System: Identity verification in progress ...
+Agent: Perfect. Let me pull up that subscription information.
+System: Querying the system for subscription status ...
+Agent: Alright Joyce. It looks like your subscription is active and you actually do not owe anything on it at this time.
+Agent: In the future if you would like to look this information up you can do so at the following link.
+System: A link will be sent.
+Agent: Can I help you with anything else today?
+Customer: Ok great thank you
+Customer: That is all
+Agent: Thank you and have a great day!",subscription_inquiry,status_due_amount,True,False,False,False,False,True,False,False,False,False,False,False,True,False,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+6270,"Agent: Hello, how can I help you today?
+Customer: Hi, can I change my shipping address on my order?
+Customer: I'm staying at a different house because of the pandemic
+Agent: I can help you with that. Can I please get your full name or Account ID.
+Customer: Albert Sanders
+Customer: HFS2YEAFUJ
+Agent: Thanks Albert. Let me just pull up your account.
+System: Account has been pulled up for Albert Sanders.
+Agent: Just to clarify Albert, you have an order on the way and you need to change the address since you relocated during all of this craziness?
+Customer: Yes, exactly
+Agent: Do you have your shipping status?
+Customer: I don't
+Customer: oh wait I found it. I think they delivered it at the wrong address
+Agent: Oh no! Do you have shipping status as Delivered?
+Customer: Unfortunately I do
+System: Shipping status of Delivered has been noted.
+Agent: Let me just look up this purchase and see what we can do.
+Customer: okay thank you!
+Agent: Do you have your username, email address and order ID?
+Customer: as011202
+Customer: as011202@email.com
+Customer: 9600459801
+System: Purchase validation in progress ...
+Agent: I'm going to change your address and have a package sent.
+Agent: Can I get the correct address?
+Customer: thank you so much!
+Customer: 2623 Circle Drive  Raleigh, TX 68260
+System: Order has been updated with Change address.
+Agent: Alright, I updated that for you and you should receive the order shortly. Is there anything else I can help you with?
+Customer: No that was all. Thanks so much for understanding, I really appreciate it!
+Agent: No problem Albert. You have a good weekend.",shipping_issue,manage,False,False,True,False,False,False,False,False,False,False,True,True,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+6438,"Agent: Hi.  How can I help you?
+Customer: When does the fall collection drop?  I'm so ready for pumpkin spice everything
+System: Searching the FAQ pages ...
+System: System Action: search timing
+Agent: The fall collection with be out on October 3rd!
+Customer: Can't wait.  Thank you!
+Agent: Great!
+Customer: That's all I need!
+Agent: Ok, I'll end this chat now",storewide_query,timing_1,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,True,False,False,False,False,False,False,False,False,True,False,False,False
+6958,"Customer: How does the jacket shrink after wash?
+Agent: Hi! how are you doing today? What can i help you wtih?
+System: Searching the FAQ pages ...
+System: System Action: search jacket
+Agent: let me check!
+System: FAQ answer related to jacket (other1) was selected.
+Agent: No, it doesnt! the jacket is made of high quality fabric that doesn't shrink after washing.
+Agent: we recommend line drying the jacket or putting it in the dryer with low heat
+Agent: do you need anhthing else?
+Customer: no",single_item_query,jacket_other_1,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,True,False,False,False,False,False,False,True,False,False,False,False,True
+656,"Customer: Hi
+Agent: Hello! How may I help you today?
+Customer: I would like to return an item
+Customer: which I brought
+Agent: Okay, what is the issue with the item?
+Customer: product has a strain on it
+Agent: I am very sorry for the issue. Can I have your full name or Account ID please?
+Customer: Alessandro Phoenix
+System: Account has been pulled up for Alessandro Phoenix.
+Customer: order ID is 5763783903
+Agent: Thank you for that. In order to validate your purchase, can you provide your Username, Email Address, and Order ID please?
+Customer: Username: ap880682
+Customer: Email Address: ap880682@email.com
+Customer: Order ID: 5763783903
+System: Purchase validation in progress ...
+System: Searching the FAQ pages ...
+System: Membership level of  has been noted.
+Agent: Perfect, I have validated the purchase. What is your membership level?
+Customer: Bronze
+Agent: When did you purchase the item?
+Customer: 2019-07-29
+Agent: Okay, do you have your receipt?
+System: Membership level of Bronze has been noted.
+Customer: I have a order statement
+Agent: Is that the receipt that came with the purchase?
+Customer: yes
+Agent: Perfect, I have good news, you are eligible to return the item. I will send over a shipping label for you to print out. Can I get your full address please?
+Agent: Are you still there?
+Customer: my address
+Customer: 3173 Primrose Ave  Baltimore, MI 97198
+System: Details of 3173 Primrose Ave Baltimore, MI 97198 have been entered.
+Agent: Would you like to return the item By Mail, In Store, or the Drop Off Center?
+Customer: by mail
+System: Order has been updated with By Mail.
+Agent: Thank you! I have processed the refund and have sent the shipping label to your email address. Is there anything else I can help you with?
+Customer: ok thanks.
+Customer: that all, thank you
+Agent: Have a great day!",product_defect,return_stain,False,False,True,False,False,False,False,False,False,True,False,True,True,False,False,False,True,True,False,False,False,False,False,False,False,False,False,False,False,False
+5560,"Agent: Hello. How may I help you today?
+Customer: Hi, I have a charge on my bill for $69 but I have not bought or received anything from your company.
+Agent: Lets take a look and see if we can figure that out.
+Agent: May I have your name please?
+Customer: Alessandro Phoenix
+System: Account has been pulled up for Alessandro Phoenix.
+Agent: Thank you. May I have your username, email, and order ID please?
+Customer: aphoenix330@email.com
+Customer: user name is aphoenix330
+Customer: order id is 6253926749
+System: Purchase validation in progress ...
+System: Querying the system for an answer ...
+Agent: Alessandro. Im sorry that happened. It does appear to be a company error. Let me get that fixed for you.
+Customer: I appreciate that.
+System: Order has been updated with give credit.
+Agent: Ok I have reversed that purchase and everything should be back to normal.
+Agent: Is there anything else I can help you with?
+Customer: Thanks for your help.  That was all I needed.
+Agent: Great have a nice day.",purchase_dispute,mistimed_billing_never_bought,False,True,True,False,False,False,False,False,False,False,False,True,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+2308,"Agent: Welcome to AcmeBrands. How may I help?
+Customer: Hi! I need help becuase my credit card keeps getting rejected
+Agent: OK. I can help.
+Agent: The website keeps saying invalid card?
+Customer: Yes
+Customer: What should i do
+Agent: OK. First, try reentering the payment info and submitting. Let me know if that works.
+System: Agent is looking for solutions ...
+Customer: i just tried but it didn't work
+Agent: Ok. Try logging out and in and seeing if it refreshes.
+System: Agent is looking for solutions ...
+Agent: Did that work?
+Customer: no, sorry L( what else
+Agent: Please double check the expiration on your card. Is it still good?
+System: Details of  have been entered.
+Agent: Is the card still valid?
+Customer: oh that was it
+Customer: it expired last week!
+Agent: That explains it.
+Agent: No problem.
+Customer: have a great dya
+Agent: You too!",troubleshoot_site,credit_card,False,False,False,False,False,False,False,False,False,True,False,False,False,False,False,False,False,False,True,True,False,False,False,False,False,False,False,False,False,False
+707,"Customer: hello.
+Agent: Hello! Can you tell me your name?
+Customer: Joseph Banter
+Agent: Thanks, Joseph. What can I help you with today?
+Customer: I got a refund for a shirt and just wanted to check on its status.
+Agent: I can help you with that. Can you give me your account ID please?
+Customer: I don't have my account ID, I can give you the order ID.
+Customer: 5836198403
+Agent: Ok, let me check on that.
+System: Account has been pulled up for .
+Agent: Can you provide me with your username and email address?
+Customer: jbanter9
+Customer: jbanter9@email.com
+System: Purchase validation in progress ...
+Agent: It looks like your refund is complete. The money was refunded to the card you associated with your account.
+Customer: Oh okay, well thanks for checking on that for me.
+Agent: Is there anything else I can help you with today, Joseph?
+Customer: No thanks. Have a good day.
+Agent: Thank you, you as well.",product_defect,refund_status,False,False,True,False,False,False,False,False,False,False,False,False,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+555,"Customer: Hello
+Agent: Hi! How may I help you?
+Customer: Can you tell me when the local store closes?
+System: Searching the FAQ pages ...
+System: System Action: search timing
+Agent: Local store hours vary! Usually, we are open from 8 AM to 11 PM but you can double check on www.acmebrands.com.
+Agent: Can I help you with anything else?
+Customer: Oh great! So I can buy things during that time and shop without any issues?
+Agent: Yes! :)
+Customer: Awesome, also, are there perks available for Bronze members?
+System: System Action: search timing
+System: System Action: search membership
+Agent: Yes! Bronze members are invited to the annual holiday party which includes a free flight and open bar. Also, they save on shipping fees and receive promo codes.
+Agent: Can I help with anything else?
+Customer: Excellent thank you for the information.
+Agent: Of course! :)
+Customer: No that's all!
+Customer: Have a great day
+Agent: Thank you so much for shopping with us! Have a great day!",storewide_query,timing_2,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,True,False,False,False,False,False,False,False,False,True,True,False,False
+9822,"Agent: hello
+Customer: Hi, I wanted ot make sure that shipping cost was included in the advertised cost. I got an email showing that it wasnt. Was there anything you could do to help me with that?
+Agent: sure I can
+Agent: Give me your full name
+Customer: Joseph Banter
+System: Account has been pulled up for Joseph Banter.
+Agent: Give me your order id, username and account id
+Customer: 6355448853
+Customer: jbanter8
+Customer: VEXK7QGSSC
+System: Identity verification in progress ...
+Agent: Send me your email address
+Customer: sure thing. my email is jbanter8@email.com
+System: Purchase validation in progress ...
+Agent: Purchase validated
+System: Querying the system for an answer ...
+Agent: I have checked the system, everything is normal with your account. The shipping cost was added
+Customer: Aweosme, thank you so much for checking
+Agent: The email is incorrect
+Agent: You are welcome
+Agent: Will this be all for today?
+Customer: Yep thatll be it!",shipping_issue,status,True,True,True,False,False,False,False,False,False,False,False,False,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+6483,"Agent: Hello, how can i help you today
+Customer: Hello, I would like to know if you have the Calvin Klein boots in size 9? The website is saying unavailable
+System: Searching the FAQ pages ...
+System: System Action: search boots
+System: FAQ answer related to boots (other3) was selected.
+Agent: The boots come in many different sizes but if the website has it listed as unavailable they are sadly out of stock. They will be restocked at the first of the month.
+Customer: Ok, thank you for that information
+Agent: No problem, is there anything else i can help you with?
+Customer: That is all",single_item_query,boots_other_3,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,True,False,False,False,False,False,True,False,False,False,False,False,True
+9665,"Customer: Hello
+Agent: Hello, how may I help you?
+Customer: My username doesn't work
+Customer: I think I forgot it
+Agent: Okay, I'll help you out. Can I have your full name please?
+Customer: Joyce Wu
+Agent: I will also need two of the following: zip code/phone number/email
+System: Account has been pulled up for Joyce Wu.
+Customer: my zip code is 30256
+Customer: phone number is (900) 680-0605
+System: Identity verification in progress ...
+Agent: Thank you, looks like your username is jwu1
+Customer: oh
+Customer: i've been trying jow1
+Customer: thank you
+Agent: Okay, glad we worked it out. Is there anythingn else you need?
+Customer: no. that was all
+Customer: thank you
+Agent: Okay, have a great day!",account_access,recover_username,True,False,False,False,False,False,False,False,False,False,False,False,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+4319,"Agent: Hi how can I help you
+Customer: i was charged for an order even though i never bought anything
+Agent: OK let's take care of that. What's your full name?
+Customer: Name: Norman Bouchard
+Agent: And can I get your user name, email and order id
+System: Account has been pulled up for Norman Bouchard.
+Customer: Username: normanb7
+Customer: Email Address: normanb7@email.com
+Customer: Order ID: 5623321968
+System: Purchase validation in progress ...
+System: Querying the system for an answer ...
+Agent: What is your membership level?
+Customer: GOLD
+System: Membership level of GOLD has been noted.
+System: Order has been updated with give credit.
+Agent: Great, we value our gold members so I have refunded your account the full amount for this order.
+Customer: thannk yoU!
+Agent: Anything else today?
+Customer: nope
+Customer: thats all
+Agent: Have a nice day",purchase_dispute,mistimed_billing_never_bought,False,True,True,False,False,False,False,False,False,False,False,True,True,False,False,False,True,False,False,False,False,False,False,False,False,False,False,False,False,False
+6573,"Agent: Hi, how can I help you?
+Customer: Hi, I'd like to check in on my account and what types of shipping I can get please
+Agent: Okay, can I have your name
+Customer: Sure, it's Albert Sanders
+System: Account has been pulled up for Albert Sanders.
+Agent: What membership level are you?
+Customer: I am a Gold level
+System: Searching the FAQ pages ...
+System: System Action: search membership
+System: System Action: search pricing
+Agent: You save on shipping fees with a gold membership
+Customer: How about international shipping?  Is that included?
+Agent: Yes it is included
+Customer: Perfect, thank you!
+Agent: Is there anything else I can help you with?
+Customer: That is all for today, have a good one!
+Agent: Thanks you too",manage_account,status_shipping_question,False,False,False,False,False,False,False,False,False,False,False,False,True,False,False,False,False,True,False,False,False,False,False,False,False,True,False,True,False,False
+228,"Agent: Hello
+Agent: How can I help you?
+Customer: Hi, i would like to check the status of a shipped item. I a notification by email saying order arrived today, but i have not received anything
+Customer: *got
+Agent: Ok, let me look that up for you.
+Customer: okay
+Agent: Could I have your full name or account id?
+Customer: Alessandro Phoenix. My account id is KHUWVF8B0D
+Agent: And can I have the order id, username, and email address?
+Customer: order id: 8413365066 | username: aphoenix161 | email: aphoenix161@email.com
+Agent: It was supposed to arrive today?
+Customer: i guess all the email says is order arrived today, but i don't have it
+Agent: Sometimes the packages are marked as delivered by mistake but it can take up to few more days to arrive.
+Agent: If it still has not arrived in a few days, let us know so that we can resolve the issue.
+Customer: okay, thank you
+Agent: You are welcome.
+Agent: Is there anything else I can help you with.
+Customer: no that will be all, thank you again for you help
+Agent: Have a nice day.
+Customer: you too
+System: Account has been pulled up for Alessandro Phoenix.
+System: Purchase validation in progress ...
+System: A reason of 1 has been recorded.",shipping_issue,status,False,False,True,False,False,False,False,False,True,False,False,False,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+7053,"Agent: Hello and welcome to AcmeCorp, how can I help you today?
+Customer: Hi! I was trying to use a promo code while making a purchase this morning but the code is showing invalid.
+Customer: I was hoping you could help me with it
+Customer: I got this code 8 days
+Customer: ago
+Agent: Sorry to hear that.  I'll be happy to assist with this.  Can I have the full name on your account?
+Customer: Albert Sanders
+System: Account has been pulled up for .
+System: Account has been pulled up for Albert Sanders.
+Agent: I am going to check our system about this.
+System: Querying the system for an answer ...
+Agent: Yes, our promo codes last 7 days only, so yours is expired now.
+Agent: May I ask your membership level?
+Customer: Oh
+Customer: Silver
+Agent: Yes, as a valued Silver member, I can give you another promo code complimentary.
+System: Membership level of Silver has been noted.
+Customer: Thank you
+Customer: Appreciate it
+System: A promo code has been created.
+Agent: Here is a promo code for 20% off your next purchase.  Good for the next 7 days.  Q70PF
+Agent: You're welcome.  Is there anything else I can assist you with today?
+Customer: Thats all. You have been very helpful. Thank you
+Agent: Wonderful, have a nice day!",purchase_dispute,promo_code_out_of_date,False,True,False,False,True,False,False,False,False,False,False,False,True,False,False,False,True,False,False,False,False,False,False,False,False,False,False,False,False,False
+7257,"Agent: Hi, how are you doing today?
+Customer: Hi, I forgot my username and I need to access my account.
+Agent: No problem, I can look that up for you! What is your name?
+Customer: Sanya Afzal
+System: Account has been pulled up for Sanya Afzal.
+Agent: Thanks Sanya. In order to verify your identity, I will need some information from you. What is your zip code and email address?
+Customer: 77696 is my zip code.  I don't know the email that is associated with my account.  But I have a phone number if that helps?
+Agent: Yes, phone number works great!
+Customer: Phone Number: (753) 731-8447
+System: Identity verification in progress ...
+Agent: It looks like your username is safzal1
+Customer: Great thank you for the help!  Can you hold for a second while I see if that works?
+Agent: Sure!
+Customer: Yes, it works!  That's all I needed today.  Thanks again
+Agent: You're welcome! Have a great day :0",account_access,recover_username,True,False,False,False,False,False,False,False,False,False,False,False,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+7991,"Agent: Hello. How can i help you today?
+Customer: I wanted to check and see if my premium subscription is due and if so get it paid today
+Agent: okay
+Agent: Can I get your full name?
+Customer: Norman Bouchard
+System: Account has been pulled up for Norman Bouchard.
+Agent: Okay, and can I get your account ID and order ID?
+Customer: Account ID: XM4Q1PF6NO
+Customer: Order ID: 8704360965
+System: Identity verification in progress ...
+System: Querying the system for subscription status ...
+Agent: Okay
+Agent: it looks like your bill was due yesterday
+System: A link will be sent.
+Customer: Can I pay that with the card on file please?
+Agent: You can use that link to check on your end for future reference I just sent it
+Agent: Yes we can process a payment with the card on file. The payment amount is 14
+Agent: can i charge the card?
+Customer: Yes please
+System: Details of 14 have been entered.
+Agent: Okay the payment has been made
+Agent: is there anything else I can help you with?
+Customer: No that is all.  Thank you
+Agent: Have a great day!",subscription_inquiry,status_due_amount,True,False,False,False,False,True,False,False,False,True,False,False,True,False,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+9174,"Agent: Hello! Thank you for contacting us today. How can I help you?
+Customer: yes i would like to know when the local store closes in my area
+Agent: Sure I can help you with that. Can I have your name please?
+Customer: David Williams
+Agent: Thank you, David. Let me pull that information up for you.
+System: Searching the FAQ pages ...
+System: System Action: search timing
+System: FAQ answer related to timing (question2) was selected.
+Agent: Local store hours can vary, but AcmeBrands encourages all of our stores to be open from 8AM to 11PM. You can always visit us online at www.acmebrands.com for 24 hour service. On the website you can make purchases,
+Agent: process refunds, and get answers to your common questions.
+Agent: Can I help you with any other information today?
+Customer: ok, thanks for the help
+Customer: that will be all
+Agent: Thank you and have a great day David!",storewide_query,timing_2,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,True,False,False,False,False,False,False,False,False,True,False,False,True
+196,"Customer: Hi, I need help some help
+Customer: Could you assist me quickly?
+Agent: Sre! What's up
+Customer: I can't see to able to buy from you because my credit card is not valid.
+Agent: okay, can you please try entereing the information again?
+Customer: No, it keeps getting rejected for some reason I can't seem to understand.
+Agent: Can you please try to log in and log out please
+Customer: I just did it and the issue keeps happening.
+Agent: Can you check the expiration date
+Customer: Oh, my mistake I did not think that could the reason but you are right! My card expired the past week.
+Customer: Thanks!
+Agent: Can i help you with anything else?
+Customer: No, that would be all. Have a good day.
+System: Searching the FAQ pages ...
+System: System Action: search pricing
+System: Agent is looking for solutions ...
+System: Details of  have been entered.
+System: Details of Can you check the expiration date have been entered.",troubleshoot_site,credit_card,False,False,False,False,False,False,False,False,False,True,False,False,False,False,False,False,False,True,True,False,False,False,False,False,False,True,False,False,False,False
+10325,"Customer: Search is loading forever on your website.
+Customer: I can't search my proffered product.
+Agent: Hello, sorry for this. If I could get your name we can troubleshoot this.
+Customer: Albert
+Agent: Thanks, ALbert. Could you try logging out of your account and back in?
+System: Agent is looking for solutions ...
+Customer: I just tried it, it didn't work.
+Agent: Sorry, could you also try clear the cookies on your web browser to see if this fixes your search?
+Customer: wow, that worked. Thank you very much.
+Agent: Is there anything else I can help with?
+System: Agent is looking for solutions ...
+Customer: That's all for today!
+Agent: Have a great day!
+Customer: You too!",troubleshoot_site,search_results,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,True,True,False,False,False,False,False,False,False,False,False
+1782,"Agent: Hello, how may I help you today?
+Customer: Hello, I need to get my subscription activated please
+Agent: Are you asking about your subscription payment?
+Customer: I need to know the status of my subscription actually.  Is there a payment due?
+Agent: Would you like to know the amount due for your subscription?
+Customer: Well it appears that I am not getting the discounts that come with the subscription.  I did not realize there was an amount due.  How much is that???
+Agent: I can look that up for you. First, can I please have your full name or account ID?
+Customer: Joyce Wu AGQP0PDC5J
+System: Account has been pulled up for Joyce Wu.
+Agent: Thank you
+Customer: np
+Agent: Can I also have your order ID?
+Customer: 1140294306
+System: Identity verification in progess ...
+System: Querying the system for subscription status ...
+Agent: I can see that your subscription is currently active. However, you have a subscription fee of $55 due today.
+System: A link will be sent.
+Customer: Okay thank you I will take care of it
+System: A link will be sent.
+Agent: I've sent you a link to your account so that you can look up your subscription status in the future.
+Customer: Can I pay with you
+Customer: Thank you
+Agent: yes you can pay
+Agent: Would you like to pay now?
+Customer: Sure its a visa 1111 1111 1111 1111
+System: Querying the system for subscription status ...
+Agent: Ok
+System: Querying the system for subscription status ...
+Agent: one moment please
+Customer: ok
+System: Account has been updated with renew subscription.
+System: Details of 55 have been entered.
+Agent: I've successfully processed your subscription payment.
+Agent: Is there anything else I can help you with today?
+Customer: Okay thank you have a day
+Agent: Thank you. Have a great day!",subscription_inquiry,status_due_amount,True,False,False,False,False,True,False,False,False,True,False,False,True,True,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+8551,"Agent: Thank you for shopping with AcmeBrands! How may I help you?
+Customer: i need to remove an item from my order because my wife decided after i placed the order that she did not want something.
+Agent: I can help you with that. May I have your full name to pull up your account?
+Customer: Chloe Zhang
+System: Account has been pulled up for Chloe Zhang.
+Agent: Thank you. May I also have your account ID and order ID?
+Customer: TK60Y0KLJN  8579248178
+System: Identity verification in progress ...
+Agent: Do you know the shipping status of your order?
+Customer: delivered
+System: Shipping status of delivered has been noted.
+Agent: What is your membership level?
+Customer: guest
+System: Membership level of guest has been noted.
+Agent: Okay. Since it has already arrived, we can start the return process.
+Customer: ok
+Agent: May I have your username and email address?
+Customer: username chloez and email czhang777@email.com
+Agent: Thanks! How would you like your refund to be processed? You can do it via gift card, having the amount added back to your account, receive a paper check, or have it directly put back onto your credit card.
+Customer: put back onto my credit card
+Agent: Great! Now, how much was the item you need to return?
+Customer: $84
+Agent: Okay. $84 will be refunded to your credit card shortly. You will also receive a shipping label to send the item back. Is there anything else you need?
+Customer: that is all.
+Agent: Have a great day!",order_issue,manage_cancel,True,False,False,False,False,False,False,False,False,False,True,False,True,False,False,False,True,False,False,False,False,False,False,False,False,False,False,False,False,False
+574,"Customer: hello
+Agent: Hi! How may I help you?
+Customer: I want to change the name on the account because the name is spelled incorrectly
+Agent: Sure! One moment.
+Agent: May I have your full name or account ID?
+Customer: Rodriguez Domingo
+System: Account has been pulled up for Rodriguez Domingo.
+System: A reason of Rodriguez Domingo has been recorded.
+Agent: OK. Now I need to verify your identity with any three of the following: zip code, phone number, PIN number, username, password, email, or previous order ID.
+Customer: OKAY
+Customer: Name: Rodriguez Domingo  Password: NMXGhdLu  Member Level: Silver  Pin Number: 387614
+Agent: Great, I just need one more of the items I mentioned in the last messageg.
+Agent: *message
+Customer: Order ID: 9810359478
+Agent: Perfect! One moment.
+System: Identity verification in progess ...
+Agent: Is Rodriguez Domingo the correct spelling?
+Customer: YES
+System: Account has been updated with Rodriguez Domingo.
+Agent: Your account has been updated! Can I help with anything else?
+Agent: This chat will disconnect automatically after two minutes.
+Customer: NO THANKS
+Customer: THANK YOUR HELP
+Agent: Thank you so much for shopping with us! Have a great day :)",manage_account,manage_change_name,True,False,False,False,False,False,False,False,True,False,False,False,True,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+10432,"Agent: Hello, thank you for contacting AcmeBrand. How may I help you?
+Customer: Yes i would like to check the status of my refund  and to make sure its going to the right payment methond
+Agent: Sure thing I'll be happy to look into that for you.
+Agent: Could you provide me with your Full name please?
+Customer: Sure thing its Crystal Minh
+System: Account has been pulled up for Crystal Minh.
+Agent: Great I was able to pull up your acocunt. I'll need to also find the details for the refund. Could I have your Username, Email Address and Order ID please?
+Customer: My username is cminh403, email is cminh403@email.com and order is is  4378210519
+System: Purchase validation in progress ...
+Agent: Alright I was able to pull up the refund details.
+Agent: Your refund is currently in progress. The payment method is listed as by chat.
+Customer: okay, great! thank you so much for your help today
+Agent: was there anything else I could do for you?
+Customer: that ill be all
+Agent: No problem. Thank you for shopping with us. Have a great day",product_defect,refund_status,False,False,True,False,False,False,False,False,False,False,False,False,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+7969,"Customer: Hello, I would like to check the status of my order as the payment method seems to be wrong
+Agent: hello
+Agent: sure
+Agent: what is your fullname?
+Agent: also please provide account id and order id
+Customer:  Albert Sanders
+Customer: B7KGY5XAXO, 3419916665
+System: Account has been pulled up for Albert Sanders.
+System: Identity verification in progress ...
+Agent: What is your shipping status
+Customer: Order received
+System: Shipping status of Order received has been noted.
+Agent: What apyment method would you like me to change it to?
+Customer: my credit card on file please
+System: Order has been updated with credit card.
+Agent: Do you need anything else?
+Customer: that is it",order_issue,status_payment_method,True,False,False,False,False,False,False,False,False,False,True,True,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False

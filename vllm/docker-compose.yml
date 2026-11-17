@@ -1,0 +1,35 @@
+# vLLM OpenAI-compatible server for Gemma 4 E4B.
+# Hardware differences live in profiles/*.env (image, model, memory fraction), not here.
+# Use via ./serve.sh <profile>, or: docker compose --env-file profiles/gb10.env up -d
+services:
+  vllm:
+    image: ${VLLM_IMAGE}
+    container_name: ${CONTAINER_NAME:-vllm-gemma}
+    gpus: all
+    ipc: host
+    restart: ${RESTART_POLICY:-no}      # set RESTART_POLICY=unless-stopped in .env for a permanent deployment
+    ports:
+      - "${PORT:-8000}:8000"
+    volumes:
+      - ${HF_CACHE:-${HOME}/.cache/huggingface}:/root/.cache/huggingface
+      - ../models:/models:ro                                           # local fine-tuned checkpoints (see profiles/gb10-sft.env)
+      - ${HOME}/.cache/vllm-docker/vllm:/root/.cache/vllm            # torch.compile cache: fast restarts
+      - ${HOME}/.cache/vllm-docker/flashinfer:/root/.cache/flashinfer
+    environment:
+      - HF_TOKEN=${HF_TOKEN:-}
+    entrypoint: ["/bin/bash", "-c"]
+    command:
+      - >
+        exec vllm serve ${MODEL}
+        --served-model-name ${SERVED_NAME}
+        --host 0.0.0.0 --port 8000
+        --max-model-len ${MAX_MODEL_LEN}
+        --max-num-seqs ${MAX_NUM_SEQS}
+        --gpu-memory-utilization ${GPU_MEM_UTIL}
+        ${EXTRA_ARGS:-}
+    healthcheck:
+      test: ["CMD-SHELL", "curl -sf http://localhost:8000/health || exit 1"]
+      interval: 15s
+      timeout: 5s
+      retries: 60
+      start_period: 60s

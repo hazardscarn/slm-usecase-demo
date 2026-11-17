@@ -1,0 +1,13 @@
+{
+  "optimizer steps": 267,
+  "wall time, training + evaluation (min)": 147.0,
+  "pure training-step time (min)": 140.3,
+  "median step time (s)": 32.16,
+  "median throughput (tokens/s)": 517,
+  "peak GPU memory (GB)": 12.0,
+  "base model in GPU memory (GB)": 9.3,
+  "trainable parameters (M)": 34.9,
+  "final train loss": 0.003,
+  "final validation loss": 0.002,
+  "final validation token accuracy": 1.0
+}

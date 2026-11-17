@@ -1,0 +1,29 @@
+# Notebook / evaluation environment. The vLLM server runs in Docker (see vllm/README.md).
+# Setup:  uv venv .venv --python 3.12 && uv pip install -r requirements.txt --python .venv/bin/python
+#         .venv/bin/python -m ipykernel install --user --name slm-demo --display-name "slm-demo (.venv)"
+# Keep this file in sync whenever a notebook or src/ module adds an import.
+# --- notebooks / evaluation ---
+openai==3.52.0
+pandas==3.1.1
+numpy==2.5.5
+matplotlib==3.11.2
+tqdm==4.70.1
+ipykernel==7.4.0
+nbformat==5.11.1
+nbconvert==7.17.2
+nbclient==0.11.0
+# --- SFT training (QLoRA) ---
+# torch needs the CUDA 13 build: uv pip install torch==2.13.0 --index-url https://download.pytorch.org/whl/cu130 --extra-index-url https://pypi.org/simple
+torch==2.13.0
+transformers==5.23.0
+peft==0.21.3
+trl==1.18.0
+accelerate==1.16.0
+datasets==5.2.0
+bitsandbytes==0.50.2
+tensorboard==2.21.0
+safetensors==0.8.0
+huggingface-hub==2.4.0
+# --- Gemini reference eval ---
+google-genai==3.4.0
+python-dotenv==1.2.4

@@ -1,0 +1,7 @@
+metric,"Gemma 4 E4B 4-bit, zero-shot",Gemma 4 E4B fine-tuned,gemini-3.6-flash
+Flow accuracy,0.828,0.942,0.906
+Intent accuracy,0.75,0.906,0.824
+Action flags: overall accuracy,0.9667333333333333,0.9964666666666666,0.9819333333333333
+Action flags: overall F1,0.8666132050253943,0.9847569744032211,0.9268950633935796
+Action flags: macro F1,0.8860568952445043,0.9705160502909292,0.9446114958213367
+All 30 flags correct in one call,0.394,0.91,0.564

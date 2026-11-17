@@ -1,0 +1,11 @@
+,"Base, mixed 4/8-bit","Base, BF16","Fine-tuned, BF16","Fine-tuned, 4-bit (W4A16)",Gemini 3.6 Flash
+Flow accuracy,82.8%,82.8%,94.2%,94.8%,90.6%
+Intent accuracy,75.0%,77.0%,90.6%,91.2%,82.4%
+Action flags: overall accuracy,96.7%,96.9%,99.6%,99.6%,98.2%
+Action flags: overall F1,86.7%,87.6%,98.5%,98.4%,92.7%
+Action flags: macro F1,88.6%,89.9%,97.1%,96.9%,94.5%
+All 30 flags correct in one call,39.4%,41.6%,91.0%,90.8%,56.4%
+model size on disk (GB),8.1,16.0,16.0,10.1,n/a (API)
+prompt tokens per call,"2,067.0","2,067.0",322.0,322.0,"2,054.0"
+output tokens per call,208.0,207.0,201.0,201.0,321.0
+calls per second,4.6,2.1,2.4,4.2,4.1

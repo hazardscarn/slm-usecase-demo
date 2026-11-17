@@ -1,0 +1,8 @@
+,minutes
+data prep,0.1
+load base model,1.5
+training (incl. evaluation),147.0
+adapter off vs on check,0.5
+save adapter,0.0
+merge + save checkpoint,2.7
+total,151.79999999999998
